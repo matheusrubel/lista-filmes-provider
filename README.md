@@ -1,17 +1,11 @@
-# wishlist_app
+# Lista de Filmes
 
-A new Flutter project.
+Projeto Flutter com Provider feito pra disciplina de mobile.
 
-## Getting Started
+O usuario pode adicionar filmes numa lista e remover quando quiser.
 
-This project is a starting point for a Flutter application.
+## Telas
 
-A few resources to get you started if this is your first Flutter project:
+- MoviePage - mostra os filmes disponíveis pra adicionar
+- ListPage - lista os filmes salvos com contador e opção de remover
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
